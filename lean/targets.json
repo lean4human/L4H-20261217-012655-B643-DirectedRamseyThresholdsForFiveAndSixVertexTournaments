@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012655-B643-DirectedRamseyThresholdsForFiveAndSixVertexTournaments",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "407ad71606000090df543e4c45d4283414e2c66408bfe85fcbbcd5b89400192c",
+      "source": {
+        "revision": "638e0bb4284fc862cb7c06aeee77993af9e02659",
+        "path": "README.md",
+        "sha256": "63ab1c05dbac009213b3218b24839973aef6e8e20ab80fbe3127873245b2d99f",
+        "authors": [
+          "K. B. Reid, Jr.",
+          "E. T. Parker"
+        ],
+        "locator": "Bermond (1974), HAL PDF p. 3 after Lemma 2.1, the two values credited to Reid and Parker, and Proposition 2.4, PDF pp. 4–5.",
+        "prior_credit": "K. B. Reid, Jr. and E. T. Parker proved the two exact tournament values. Jean-Claude Bermond stated those values and proved the reduction from the directed graph thresholds."
+      },
+      "reading": {
+        "en": {
+          "statement": "The exact thresholds for an independent pair versus a transitive tournament on five or six vertices are $k(2,5)=14$ and $k(2,6)=28$.",
+          "title": "Exact directed Ramsey thresholds for an independent pair or a transitive tournament on five or six vertices",
+          "value": "The target records the two exact values in the same arc model as the independent-set problem, including the extremal obstruction below each threshold."
+        },
+        "zh": {
+          "statement": "二顶点独立集或五、六顶点传递竞赛图的精确阈值分别是 $k(2,5)=14$ 和 $k(2,6)=28$。",
+          "title": "二顶点独立集或五、六顶点传递竞赛图的精确有向 Ramsey 阈值",
+          "value": "固定目标使用与独立集问题相同的弧模型记录两个精确值，并刻画各阈值以下的反例。"
+        }
+      }
+    }
+  }
 }
